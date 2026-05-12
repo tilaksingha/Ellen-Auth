@@ -1,0 +1,14 @@
+[
+  {
+    "key": "abc123",
+    "creation_date": "2026-05-12",
+    "expiry_date": "2027-05-12",
+    "status": "active"
+  },
+  {
+    "key": "def456",
+    "creation_date": "2025-08-01",
+    "expiry_date": "2026-08-01",
+    "status": "banned"
+  }
+]
