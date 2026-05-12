@@ -1,14 +1,22 @@
 [
   {
     "key": "abc123",
+    "hwid": "",
+    "hwid_reset_count": 0,
     "creation_date": "2026-05-12",
     "expiry_date": "2027-05-12",
-    "status": "active"
+    "status": "active",
+    "rank": "premium",
+    "last_login": ""
   },
   {
     "key": "def456",
+    "hwid": "8F2A91CBB712",
+    "hwid_reset_count": 0,
     "creation_date": "2025-08-01",
     "expiry_date": "2026-08-01",
-    "status": "banned"
+    "status": "banned",
+    "rank": "free",
+    "last_login": "2026-04-01"
   }
 ]
