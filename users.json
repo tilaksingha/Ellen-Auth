@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "key": "XIT-TEST-001",
+      "expiry": "2027-01-01",
+      "hwid": "",
+      "status": "active",
+      "rank": "premium"
+    },
+    {
+      "key": "XIT-BANNED-001",
+      "expiry": "2027-01-01",
+      "hwid": "",
+      "status": "banned",
+      "rank": "free"
+    }
+  ]
+}
